@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+
+/*-------MENU---BARRA CONTACTOS----*/
+menu{
+    display: flex;
+}
+
+.div1{
+    display: flex;
+}
+
+ul::-webkit-scrollbar{
+    width: 5px; /* ajustar el ancho de la barra de desplazamiento SCROLL*/
+}
+
+.simbolos{
+    color: #a8a6a6;
+    fill: #a8a6a6;
+    padding: 0.2rem;
+    justify-content: center;
+    display: flex;
+    gap: 8px; /* espacio entre iconos*/
+    flex-direction: row; /*poner iconocos en fila*/
+    margin-left: 10px; /* separar los icoonos del nombre*/
+    font-size: 25px;
+    margin-top: 22px;
+}
+
+.simbolos .i2{
+    margin-bottom: 10px;
+    margin-left: 30px;
+}
+
+ul{
+    color: black;
+    display: flex;
+    flex-direction: column;
+    width: 23vw; /* aumenta el ancho del menú */
+    height: 100vh;
+    overflow: scroll; /* desbordamiento : desplazamiento*/
+    border-right: 1px solid #a8a6a6; /* línea gris vertical */
+}
+
+li{
+    list-style: none;
+    padding: 1rem; /* el espacio entre cada fila (derecha)*/
+    border-bottom: 1px solid #ccc; /* linea gris horizontal en lista de contactos*/
+}
+
+.nuevo-chat img{
+    width: 200px; /*ancho*/
+    height: 50px; /*alto*/
+    border-radius: 0%;
+    margin-left: -3px;
+    padding: 2px 2px 2px 2px;
+}
+
+img{
+    width: 60px; /* ancho */
+    height: 60px; /* alto */
+    border-radius: 50%; /*hace que la imagen se veaa redonda*/
+    display: flex;
+    margin-left: 1px;
+}
+
+menu ul li div .nombre{
+    font-size: 1.1em;
+    margin-left: 80px;
+    margin-top: -40px;
+}
+
+menu ul li div .parrafo{
+    font-size: 0.9em;
+    margin-left: 80px;
+}
+
+menu ul li .div1 .parrafo-unico{
+    font-size: 0.7em;
+    margin-left: -43px;
+    margin-top: 40px;
+    color: #a8a6a6;
+     white-space: nowrap; /*fuerza al texto en una sola línea*/
+}
+menu ul li .div1 .nombre-unico{
+    font-size: 1.1em;
+    margin-left: 20px;
+    margin-top: 20px;
+    color:black;
+}
+
+/*------CUADRO GRANDE - IMAGEN CENTRAL-------*/
+.cuadro-grande{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 85vw;
+    background-color: rgba(240, 239, 239, 0.875);
+    flex-direction: column; /*pone elementos en columna*/
+}
+
+.cuadro-grande img{
+    border-radius: 0%;
+    width: 200px;
+    height: 200px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    display: block;
+}
+
+.cuadro-grande .p1{
+    text-align: center; /* centrar texto*/
+    align-items: center; /*centrar horizontalmente*/
+    font-size: 2.5em; /*tamaño de letra más grande*/
+    margin-top: 5px;
+}
+.cuadro-grande .p2{
+    text-align: center; /* centrar texto*/
+    align-items: center; /*centrar horizontalmente*/
+    margin-top: 10px;
+}
+
